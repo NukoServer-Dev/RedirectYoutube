@@ -1,0 +1,2 @@
+# RedirectYoutube
+Youtube動画にリダイレクトさせるときに自分の動画を開かせるサービス
