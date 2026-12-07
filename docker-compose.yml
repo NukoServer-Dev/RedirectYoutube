@@ -1,0 +1,22 @@
+services:
+  web:
+    build: web
+    ports:
+      - "5000:5000"
+    depends_on:
+      - db
+    environment:
+      - ADDRESS=0.0.0.0:5000
+    platform: linux/amd64
+
+  db:
+    image: postgres:latest
+    environment:
+      POSTGRES_USER: redirectyt
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: redirectyt
+    volumes:
+      - postgres_data:/var/lib/postgresql
+
+volumes:
+  postgres_data:
